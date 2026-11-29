@@ -1198,6 +1198,7 @@ body[data-view="about"] .view-switch{display:none!important}
   footer h2,footer p,footer a,.foot-wordmark,.foot-wordmark span,.foot-credit{color:#232323!important}
   footer::before,.foot-seal{display:none}
 }
+.media-home{margin:var(--space-8) 0 0}.media-home .press-mentions{margin:0}
 </style>
 </head>
 <body>
@@ -1453,6 +1454,17 @@ body[data-view="about"] .view-switch{display:none!important}
             <span id="tip-wa-btn-label">Deel kaart in WhatsApp</span>
           </a>
         </div>
+      </div>
+    </section>
+
+    <!-- In de media (voorpagina) -->
+    <section class="media-home" id="media-home" aria-labelledby="press-mentions-b-home">
+      <div class="press-mentions" id="press-mentions-home">
+        <div class="press-mentions-head">
+          <b id="press-mentions-b-home">In de media</b>
+          <span id="press-mentions-s-home">Publicaties en vermeldingen over Community Kitchen Amsterdam:</span>
+        </div>
+        <div class="media-grid" id="media-grid-home"></div>
       </div>
     </section>
 
@@ -3227,25 +3239,27 @@ if(vsListBtn) vsListBtn.addEventListener('click', function(){
 /* ---------- media mentions renderer ---------- */
 function renderMediaMentions(){
   var grid = document.getElementById('media-grid');
+  var gridHome = document.getElementById('media-grid-home');
   var box = document.getElementById('press-mentions');
+  var boxHome = document.getElementById('press-mentions-home');
   var badge = document.getElementById('trust-media-badge');
   var badgeLabel = document.getElementById('trust-media-label');
   var list = (typeof MEDIA_MENTIONS !== 'undefined' && Array.isArray(MEDIA_MENTIONS)) ? MEDIA_MENTIONS : [];
   if(!list.length){
     if(box) box.hidden = true;
+    if(boxHome) boxHome.hidden = true;
     if(badge) badge.hidden = true;
     return;
   }
   if(box) box.hidden = false;
+  if(boxHome) boxHome.hidden = false;
   if(badge && badgeLabel){
     var names = list.slice(0, 3).map(function(m){ return m.outlet; }).join(', ');
     if(list.length > 3) names += ' +' + (list.length - 3);
     badgeLabel.textContent = T('featuredIn') + ': ' + names;
     badge.hidden = false;
   }
-  if(!grid) return;
-  grid.textContent = '';
-  list.forEach(function(item, idx){
+  function buildCard(item, idx){
     var a = document.createElement('a');
     a.className = 'media-item';
     a.href = item.url;
@@ -3281,8 +3295,16 @@ function renderMediaMentions(){
     meta.appendChild(cta);
     a.appendChild(meta);
 
-    grid.appendChild(a);
-  });
+    return a;
+  }
+  if(grid){
+    grid.textContent = '';
+    list.forEach(function(item, idx){ grid.appendChild(buildCard(item, idx)); });
+  }
+  if(gridHome){
+    gridHome.textContent = '';
+    list.forEach(function(item, idx){ gridHome.appendChild(buildCard(item, idx)); });
+  }
 }
 
 /* ---------- language ---------- */
@@ -3342,7 +3364,7 @@ function applyLang(){
   setText('pf-1-b', T('pf1b')); setText('pf-1-s', T('pf1s'));
   setText('pf-2-b', T('pf2b')); setText('pf-2-s', T('pf2s'));
   setText('pf-3-b', T('pf3b')); setText('pf-3-s', T('pf3s'));
-  setText('press-mentions-b', T('pressMentionsB')); setText('press-mentions-s', T('pressMentionsS'));
+  setText('press-mentions-b', T('pressMentionsB')); setText('press-mentions-s', T('pressMentionsS')); setText('press-mentions-b-home', T('pressMentionsB')); setText('press-mentions-s-home', T('pressMentionsS'));
   renderMediaMentions();
   setText('press-ig-label', T('pressIgLabel')); setText('press-copy-label', T('pressCopyLabel')); setText('press-og-label', T('pressOgLabel'));
   setText('how1t', T('how1t')); setText('how1p', T('how1p')); setText('how2t', T('how2t')); setText('how2p', T('how2p')); setText('how3t', T('how3t')); setText('how3p', T('how3p'));
