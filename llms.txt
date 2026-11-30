@@ -1,6 +1,6 @@
 # Community Kitchen Amsterdam
 
-> Eetkaart van Amsterdam: 62 community kitchens, buurtkeukens, restaurants en voedselmarkten waar je gratis of goedkoop lekker en gezond kunt eten, vaak samen met buurtgenoten. Een project van studenten van de Hogeschool van Amsterdam voor De Maatschappij Ben Jij (groep E).
+> Eetkaart van Amsterdam: 81 community kitchens, buurtkeukens, restaurants en voedselmarkten waar je gratis of goedkoop lekker en gezond kunt eten, vaak samen met buurtgenoten. Een project van studenten van de Hogeschool van Amsterdam voor De Maatschappij Ben Jij (groep E).
 
 Website: https://communitykitchenamsterdam.nl
 
@@ -8,7 +8,7 @@ Website: https://communitykitchenamsterdam.nl
 
 Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op naam, gerecht of adres, filteren op dag, maaltijd (ontbijt, lunch, diner, 3 gangen, koffie & thee, boodschappen), voorkeur (vegan, vegetarisch), prijs en stadsdeel, en de route naar een plek opvragen. Controleer vooraf altijd even de website van de plek zelf voor de actuele openingstijden en reserveren.
 
-## Alle plekken (62)
+## Alle plekken (81)
 
 ### Stadsdeel Centrum (8 plekken)
 
@@ -169,7 +169,7 @@ Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op na
   Let op: Maaltijdpakketten. Aanmelden vooraf via telefoon, deelname na bevestiging door Vereniging Aicha: 06 84 29 17 96
   Website: https://www.wijkconnect.com/amsterdam/organisaties/9340/kraaipan/agenda/20322/de-pakketten-van-aicha-ali
 
-### Stadsdeel Noord (5 plekken)
+### Stadsdeel Noord (6 plekken)
 
 - **BuurtBuik Noord** — Heimansweg 33, 1031 TZ Amsterdam — Prijs: Gratis — Wanneer: Dinsdagen 19:00–20:00
   In Amsterdam Noord redden buurtvrijwilligers goed eten van de afvalbak en koken er samen iets lekkers van. Het menu is altijd een verrassing en iedereen mag mee-eten.
@@ -191,6 +191,11 @@ Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op na
   Helen's Win Win Winkel is een sociale buurtwinkel waar goede producten uit restpartijen en retouren een tweede kans krijgen. Zo doe je betaalbaar boodschappen en voorkom je verspilling.
   Let op: Reserveren niet nodig, iedereen welkom. 20% extra korting met Stadspas of als klant van Helen's Free Food Market.
   Website: https://winwinwinkel.nl
+
+- **Eetcafé Bar La Papa (Het Groene Veld)** — G.J. Scheurleerweg 212c, 1027 BA Amsterdam — Prijs: Op donatiebasis — Wanneer: Maandagen 17:00–20:00 (keuken sluit om 19:00)
+  Op Het Groene Veld serveert SocieTijd de Gezelligheid een driegangenmenu dat helemaal is gemaakt van gered eten. Je betaalt op donatie, in geld of in tijd, zodat iedereen kan aanschuiven.
+  Let op: Donatierichtlijn €2–€20, of een uur van je tijd. Info en reserveren via Branko: 06 55 75 55 20 (WhatsApp/sms).
+  Website: https://hetgroeneveld.amsterdam/en/agenda/
 
 ### Stadsdeel Nieuw-West (15 plekken)
 
@@ -255,7 +260,7 @@ Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op na
   Let op: Tijdens de kerstvakantie gesloten (18 december t/m 3 januari).
   Website: https://stichtingbuursaam.nl/buurtkeuken/
 
-### Stadsdeel Zuidoost (5 plekken)
+### Stadsdeel Zuidoost (23 plekken)
 
 - **Mensa Mensa** — Heidotistraat 94A, 1102 LD Amsterdam — Prijs: €5 voor een kleine maaltijd, €8 voor een grote maaltijd — Wanneer: Di-vr 10:00-19:30
   Een eethuis dat vindt dat gezond eten een basisvoorziening is, geen luxe. Stel je bord samen uit huisgemaakte gerechten met groente in de hoofdrol, en schuif gezellig aan.
@@ -283,3 +288,75 @@ Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op na
 - Instagram: https://www.instagram.com/communitykitchen.amsterdam/
 - TikTok: https://www.tiktok.com/@communitykitchen.amsterdam
 - Ken je een plek die ontbreekt? Tip ons via Instagram.
+- **Kleiklooster** — Kleiburg 29A, 1104 EA Amsterdam — Prijs: Prijs niet vermeld — Wanneer: Woensdagen 18:30
+  Deze kleine leefgemeenschap in de Kleiburgflat in de Bijlmer ontvangt elke woensdag buurtbewoners aan tafel voor een vegetarische maaltijd. Samen eten en elkaar ontmoeten staan centraal.
+  Let op: De gemeenschap houdt ook elke dag om 20:00 een avondgebed, waar iedereen welkom is.
+  Website: https://kleiklooster.nl/avondgebed-en-maaltijd/
+- **Ontbijt & lunch Buurthuis Bonte Kraai** — Kraaiennest 68, 1104 CD Amsterdam — Prijs: Ontbijt €3, lunch vanaf €2 — Wanneer: Ma–vr: ontbijt 10:00–12:00, lunch 12:00–16:00
+  Begin de dag aan het ontbijtbuffet van de Bonte Kraai, of loop binnen voor een goedkope tosti of een Surinaams broodje tijdens de lunch. Gewoon binnenlopen, reserveren is niet nodig.
+  Let op: Ontbijt €3 (buffet, kies 2 items, met koffie/thee, jus d’orange en een gekookt eitje). Lunch: tosti’s €2, Surinaamse broodjes vanaf €3.
+  Website: https://www.buurthuizenzuidoost.nl/index.php?id=1371
+- **Maaltijd Buurthuis Bonte Kraai** — Kraaiennest 68, 1104 CD Amsterdam — Prijs: Vanaf €5 — Wanneer: Ma–wo 17:00–19:00
+  Op maandag-, dinsdag- en woensdagavond serveert de Bonte Kraai een betaalbare warme maaltijd. Het aanbod wisselt, dus vraag het beheer wat er op het menu staat.
+  Let op: Maaltijden vanaf €5.
+  Website: https://www.buurthuizenzuidoost.nl/index.php?id=2951
+- **De Kraaibundel (Buurthuis Bonte Kraai)** — Kraaiennest 68, 1104 CD Amsterdam — Prijs: Vanaf €7,50 — Wanneer: Do & vr 15:00–21:00
+  De Kraaibundel kookt op donderdag- en vrijdagmiddag en -avond Surinaamse maaltijden in de Bonte Kraai.
+  Let op: Surinaamse maaltijden vanaf €7,50. Contact: dekraaibundel@gmail.com, 06 454 883 50 (Leroy) of 06 385 671 12 (René).
+  Website: https://www.buurthuizenzuidoost.nl/index.php?id=3013
+- **Bont Eten (Buurthuis Bonte Kraai)** — Kraaiennest 68, 1104 CD Amsterdam — Prijs: Gratis — Wanneer: 1e en 3e zaterdag van de maand 14:00–17:00
+  Vrijwilligers van een yogastichting serveren een gratis vegetarische maaltijd naar Indiase recepten. Vanaf 14:00 staan chai thee en snacks klaar, om 15:00 wordt de hoofdmaaltijd geserveerd. Iedereen is welkom, wat je achtergrond ook is.
+  Let op: Aanmelden van woensdag t/m vrijdag via sms naar 06 330 823 43.
+  Website: https://www.buurthuizenzuidoost.nl/index.php?id=2159
+- **Voedselbank uitgifte Bonte Kraai** — Kraaiennest 68, 1104 CD Amsterdam — Prijs: Gratis — Wanneer: Do 11:30–16:00, vr 09:00–12:00
+  Uitgiftepunt van de Voedselbank in buurthuis Bonte Kraai, voor aangemelde klanten van de Voedselbank.
+  Let op: Aanmelden loopt via de Voedselbank of een hulpverlener: info@voedselbank.org, 020 638 44 77.
+  Website: https://www.buurthuizenzuidoost.nl/index.php?id=3611
+- **Ontbijt & lunch Buurthuis Gein** — Wisseloord 83, 1107 NB Amsterdam — Prijs: Ontbijt €3, lunch vanaf €2 — Wanneer: Ma–vr: ontbijt 10:00–12:00, lunch 12:00–16:00
+  Begin de dag aan het ontbijtbuffet van Buurthuis Gein, of loop binnen voor een goedkope tosti of een Surinaams broodje tijdens de lunch. Gewoon binnenlopen, reserveren is niet nodig.
+  Let op: Ontbijt €3 (buffet, kies 2 items, met koffie/thee, jus d’orange en een gekookt eitje). Lunch: tosti’s €2, Surinaamse broodjes vanaf €3.
+  Website: https://www.buurthuizenzuidoost.nl/index.php?id=928
+- **Rosa's Daghap (Buurthuis Gein)** — Wisseloord 83, 1107 NB Amsterdam — Prijs: €6 — Wanneer: Maandagen 17:00–20:00
+  Elke maandag serveert Buurthuis Gein Rosa's Daghap: een lichte maaltijd met toetje voor een klein prijsje. Alleen ter plekke eten, reserveren is niet nodig.
+  Let op: Daghap met toetje, €6. Afhalen is niet mogelijk.
+  Website: https://www.buurthuizenzuidoost.nl/index.php?id=3916
+- **Samen aan Tafel in Gein (Buurthuis Gein)** — Wisseloord 83, 1107 NB Amsterdam — Prijs: Prijs niet vermeld — Wanneer: Oneven donderdagen 18:00–20:00
+  Koken, delen en van elkaar leren: bij Samen aan Tafel in Gein bereiden buurtbewoners samen een maaltijd en eten die samen op. Iedereen is welkom.
+  Let op: Georganiseerd door PBAZO, de organisatie achter de BuurtHuizen in Zuidoost.
+  Website: https://www.buurthuizenzuidoost.nl/index.php?id=3874
+- **Ontbijt & lunch Buurtcentrum Holendrecht** — Holendrechtplein 38, 1106 LA Amsterdam — Prijs: Ontbijt €3, lunch vanaf €2 — Wanneer: Ma–vr: ontbijt 10:00–12:00, lunch 12:00–16:00
+  Begin de dag aan het ontbijtbuffet van Buurtcentrum Holendrecht, of loop binnen voor een goedkope tosti of een Surinaams broodje tijdens de lunch. Gewoon binnenlopen, reserveren is niet nodig.
+  Let op: Ontbijt €3 (buffet, kies 2 items, met koffie/thee, jus d’orange en een gekookt eitje). Lunch: tosti’s €2, Surinaamse broodjes vanaf €3.
+  Website: https://www.buurthuizenzuidoost.nl/index.php?id=928
+- **Seniorenkeuken Holendrecht (Buurtcentrum Holendrecht)** — Holendrechtplein 38, 1106 LA Amsterdam — Prijs: Prijs niet vermeld — Wanneer: Donderdagen 15:00–20:00 (om de week)
+  Bij de Seniorenkeuken koken en eten oudere buurtbewoners samen in buurtcentrum Holendrecht.
+  Let op: Info via PBAZO: info@pbazo.nl.
+  Website: https://www.buurthuizenzuidoost.nl/index.php?id=3016
+- **Voedselbank uitgifte Holendrecht** — Holendrechtplein 38, 1106 LA Amsterdam — Prijs: Gratis — Wanneer: Woensdagen 09:00–12:00
+  Uitgiftepunt van de Voedselbank in buurtcentrum Holendrecht, voor aangemelde klanten van de Voedselbank.
+  Let op: Aanmelden loopt via de Voedselbank of een hulpverlener: info@voedselbank.org, 020 638 44 77.
+  Website: https://www.buurthuizenzuidoost.nl/index.php?id=3612
+- **Lunch Wijkcentrum Kwakoe** — Elizabeth Cady Stantonplein 1, 1102 BL Amsterdam — Prijs: Vanaf €2 — Wanneer: Ma–vr 12:00–16:00
+  Loop binnen bij Kwakoe voor een goedkope lunch: tosti’s voor €2, of Surinaamse broodjes vanaf €3.
+  Let op: Tosti’s (ham, kipfilet of kaas) €2; Surinaamse broodjes (o.a. kipkerrie, bakkeljauw en POM) vanaf €3.
+  Website: https://www.buurthuizenzuidoost.nl/index.php?id=3024
+- **Maaltijd Wijkcentrum Kwakoe (Surinaams Smulparadijs)** — Elizabeth Cady Stantonplein 1, 1102 BL Amsterdam — Prijs: Vanaf €8 — Wanneer: Ma–vr 16:00–21:00
+  Op doordeweekse avonden serveert Surinaams Smulparadijs samen met PBAZO betaalbare Surinaamse maaltijden in wijkcentrum Kwakoe.
+  Let op: Maaltijden vanaf €8.
+  Website: https://www.buurthuizenzuidoost.nl/index.php?id=3453
+- **Buurtontbijt Nellestein (Campanile Hotel)** — Loosdrechtdreef 3, 1108 AX Amsterdam — Prijs: €3 — Wanneer: Ma, do & vr 10:00–11:30
+  Het buurtontbijt van Nellestein wordt geserveerd in het Campanile Hotel: stel je ontbijt zelf samen uit het buffet, reserveren is niet nodig.
+  Let op: Ontbijt €3 (kies 2 items, met koffie/thee, jus d’orange en een gekookt eitje). Niet voor groepen groter dan 4 personen.
+  Website: https://www.buurthuizenzuidoost.nl/index.php?id=3333
+- **Buurtmaaltijd Nellestein (Campanile Hotel)** — Loosdrechtdreef 3, 1108 AX Amsterdam — Prijs: Hoofdgerecht €14 — Wanneer: Laatste zondag van de maand 17:00–20:00
+  Eén keer per maand schuiven buurtbewoners van Nellestein aan in het Campanile Hotel voor een buurtmaaltijd en een goed gesprek.
+  Let op: Hoofdgerecht €14, voor- of nagerecht €4,50. Aanmelden via info@pbazo.nl; geef allergieën of dieetwensen meteen door.
+  Website: https://www.buurthuizenzuidoost.nl/index.php?id=3346
+- **Ontbijt & lunch NoLIMIT** — Geldershoofd 80, 1103 BG Amsterdam — Prijs: Ontbijt €3, lunch vanaf €2 — Wanneer: Ma–vr: ontbijt 10:00–12:00, lunch 12:00–16:00
+  Begin de dag aan het ontbijtbuffet van NoLIMIT, of loop binnen voor een goedkope tosti of een Surinaams broodje tijdens de lunch. Gewoon binnenlopen, reserveren is niet nodig.
+  Let op: Ontbijt €3 (buffet, kies 2 items, met koffie/thee, jus d’orange en een gekookt eitje). Lunch: tosti’s €2, Surinaamse broodjes vanaf €3.
+  Website: https://www.buurthuizenzuidoost.nl/index.php?id=1745
+- **Kammies Krioro Kukru (NoLIMIT)** — Geldershoofd 80, 1103 BG Amsterdam — Prijs: Vanaf €7,50 — Wanneer: Zaterdagen 13:00–17:00
+  Elke zaterdagmiddag serveert Kammies Krioro Kukru traditionele Surinaamse gerechten bij NoLIMIT.
+  Let op: Traditionele Surinaamse gerechten vanaf €7,50. Contact: claudiakammeron@hotmail.com, 06 263 927 83.
+  Website: https://www.buurthuizenzuidoost.nl/index.php?id=3063
