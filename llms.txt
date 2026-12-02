@@ -1,6 +1,6 @@
 # Community Kitchen Amsterdam
 
-> Eetkaart van Amsterdam: 81 community kitchens, buurtkeukens, restaurants en voedselmarkten waar je gratis of goedkoop lekker en gezond kunt eten, vaak samen met buurtgenoten. Een project van studenten van de Hogeschool van Amsterdam voor De Maatschappij Ben Jij (groep E).
+> Eetkaart van Amsterdam: 80 community kitchens, buurtkeukens, restaurants en voedselmarkten waar je gratis of goedkoop lekker en gezond kunt eten, vaak samen met buurtgenoten. Een project van studenten van de Hogeschool van Amsterdam voor De Maatschappij Ben Jij (groep E).
 
 Website: https://communitykitchenamsterdam.nl
 
@@ -8,7 +8,7 @@ Website: https://communitykitchenamsterdam.nl
 
 Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op naam, gerecht of adres, filteren op dag, maaltijd (ontbijt, lunch, diner, 3 gangen, koffie & thee, boodschappen), voorkeur (vegan, vegetarisch), prijs en stadsdeel, en de route naar een plek opvragen. Controleer vooraf altijd even de website van de plek zelf voor de actuele openingstijden en reserveren.
 
-## Alle plekken (81)
+## Alle plekken (80)
 
 ### Stadsdeel Centrum (8 plekken)
 
@@ -336,8 +336,6 @@ Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op na
   Uitgiftepunt van de Voedselbank in buurtcentrum Holendrecht, voor aangemelde klanten van de Voedselbank.
   Let op: Aanmelden loopt via de Voedselbank of een hulpverlener: info@voedselbank.org, 020 638 44 77.
   Website: https://www.buurthuizenzuidoost.nl/index.php?id=3612
-- **Lunch Wijkcentrum Kwakoe** — Elizabeth Cady Stantonplein 1, 1102 BL Amsterdam — Prijs: Vanaf €2 — Wanneer: Ma–vr 12:00–16:00
-  Loop binnen bij Kwakoe voor een goedkope lunch: tosti’s voor €2, of Surinaamse broodjes vanaf €3.
   Let op: Tosti’s (ham, kipfilet of kaas) €2; Surinaamse broodjes (o.a. kipkerrie, bakkeljauw en POM) vanaf €3.
   Website: https://www.buurthuizenzuidoost.nl/index.php?id=3024
 - **Maaltijd Wijkcentrum Kwakoe (Surinaams Smulparadijs)** — Elizabeth Cady Stantonplein 1, 1102 BL Amsterdam — Prijs: Vanaf €8 — Wanneer: Ma–vr 16:00–21:00
