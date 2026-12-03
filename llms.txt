@@ -1,6 +1,6 @@
 # Community Kitchen Amsterdam
 
-> Eetkaart van Amsterdam: 80 community kitchens, buurtkeukens, restaurants en voedselmarkten waar je gratis of goedkoop lekker en gezond kunt eten, vaak samen met buurtgenoten. Een project van studenten van de Hogeschool van Amsterdam voor De Maatschappij Ben Jij (groep E).
+> Eetkaart van Amsterdam: 81 community kitchens, buurtkeukens, restaurants en voedselmarkten waar je gratis of goedkoop lekker en gezond kunt eten, vaak samen met buurtgenoten. Een project van studenten van de Hogeschool van Amsterdam voor De Maatschappij Ben Jij (groep E).
 
 Website: https://communitykitchenamsterdam.nl
 
@@ -8,7 +8,7 @@ Website: https://communitykitchenamsterdam.nl
 
 Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op naam, gerecht of adres, filteren op dag, maaltijd (ontbijt, lunch, diner, 3 gangen, koffie & thee, boodschappen), voorkeur (vegan, vegetarisch), prijs en stadsdeel, en de route naar een plek opvragen. Controleer vooraf altijd even de website van de plek zelf voor de actuele openingstijden en reserveren.
 
-## Alle plekken (80)
+## Alle plekken (81)
 
 ### Stadsdeel Centrum (8 plekken)
 
@@ -76,7 +76,7 @@ Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op na
   Let op: Reserveren via 020 570 96 40.
   Website: https://zuid.combiwelbuurtwerk.nl/zuid-huis-van-de-wijk-de-pijp/
 
-### Stadsdeel West (10 plekken)
+### Stadsdeel West (11 plekken)
 
 - **BuurtBuik West** — Van Limburg Stirumstraat 119 1051 BA Amsterdam — Prijs: Gratis — Wanneer: Zaterdagen 12:30–13:30 (deuren open om 12:15)
   BuurtBuik West brengt buren samen rond een tafel vol gered voedsel, opgehaald bij winkels en horeca in de buurt. Vrijwilligers koken, iedereen mag aanschuiven en meepraten.
@@ -118,6 +118,11 @@ Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op na
   Turning Tables ontstond bij azc-bewoners die hun culturen aan tafel wilden delen. Bij de community dinners eet je samen gerechten uit de hele wereld en deel je verhalen.
   Let op: Koop op tijd een kaartje; de locatie per maand staat op Instagram.
   Website: https://www.instagram.com/_turningtables/
+
+- **Buurtboerderij Ons Genoegen** — Spaarndammerdijk 319, 1014 AA Amsterdam — Prijs: €13,50 (€9,50 met Stadspas) — Wanneer: Woensdagen, geserveerd 18:00–19:00
+  Na een brand en een volledige renovatie is de buurtboerderij in het Westerpark weer open, en op woensdagavonden serveren Manoe en haar keukenteam weer een tweegangen buurtmaaltijd. Het menu wisselt elke week, met vegetarische opties.
+  Let op: Twee gangen €13,50, of €9,50 met een Stadspas. Met een Stadspas krijg je ook 25% korting op de lunchkaart. Reserveren via info@buurtboerderij.nl of 020 337 6820.
+  Website: https://www.buurtboerderij.nl/nl/eten-drinken
 
 ### Stadsdeel Oost (12 plekken)
 
