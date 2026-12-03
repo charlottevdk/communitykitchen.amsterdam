@@ -1,6 +1,6 @@
 # Community Kitchen Amsterdam
 
-> Eetkaart van Amsterdam: 81 community kitchens, buurtkeukens, restaurants en voedselmarkten waar je gratis of goedkoop lekker en gezond kunt eten, vaak samen met buurtgenoten. Een project van studenten van de Hogeschool van Amsterdam voor De Maatschappij Ben Jij (groep E).
+> Eetkaart van Amsterdam: 83 community kitchens, buurtkeukens, restaurants en voedselmarkten waar je gratis of goedkoop lekker en gezond kunt eten, vaak samen met buurtgenoten. Een project van studenten van de Hogeschool van Amsterdam voor De Maatschappij Ben Jij (groep E).
 
 Website: https://communitykitchenamsterdam.nl
 
@@ -8,7 +8,7 @@ Website: https://communitykitchenamsterdam.nl
 
 Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op naam, gerecht of adres, filteren op dag, maaltijd (ontbijt, lunch, diner, 3 gangen, koffie & thee, boodschappen), voorkeur (vegan, vegetarisch), prijs en stadsdeel, en de route naar een plek opvragen. Controleer vooraf altijd even de website van de plek zelf voor de actuele openingstijden en reserveren.
 
-## Alle plekken (81)
+## Alle plekken (83)
 
 ### Stadsdeel Centrum (8 plekken)
 
@@ -174,7 +174,7 @@ Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op na
   Let op: Maaltijdpakketten. Aanmelden vooraf via telefoon, deelname na bevestiging door Vereniging Aicha: 06 84 29 17 96
   Website: https://www.wijkconnect.com/amsterdam/organisaties/9340/kraaipan/agenda/20322/de-pakketten-van-aicha-ali
 
-### Stadsdeel Noord (6 plekken)
+### Stadsdeel Noord (8 plekken)
 
 - **BuurtBuik Noord** — Heimansweg 33, 1031 TZ Amsterdam — Prijs: Gratis — Wanneer: Dinsdagen 19:00–20:00
   In Amsterdam Noord redden buurtvrijwilligers goed eten van de afvalbak en koken er samen iets lekkers van. Het menu is altijd een verrassing en iedereen mag mee-eten.
@@ -199,8 +199,17 @@ Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op na
 
 - **Eetcafé Bar La Papa (Het Groene Veld)** — G.J. Scheurleerweg 212c, 1027 BA Amsterdam — Prijs: Op donatiebasis — Wanneer: Maandagen 17:00–20:00 (keuken sluit om 19:00)
   Op Het Groene Veld serveert SocieTijd de Gezelligheid een driegangenmenu dat helemaal is gemaakt van gered eten. Je betaalt op donatie, in geld of in tijd, zodat iedereen kan aanschuiven.
-  Let op: Donatierichtlijn €2–€20, of een uur van je tijd. Info en reserveren via Branko: 06 55 75 55 20 (WhatsApp/sms).
+  Let op: Donatierichtlijn €2–€20, of een uur van je tijd. Reserveren is niet nodig, loop gewoon binnen; alleen voor grote groepen is het fijn als je je vooraf even meldt.
   Website: https://hetgroeneveld.amsterdam/en/agenda/
+
+- **Warme lunch Huis van de Wijk De Meeuw** — Motorwal 300, 1021 PH Amsterdam — Prijs: €2 — Wanneer: Maandag t/m vrijdag, geserveerd om 12:30
+  In Huis van de Wijk De Meeuw in Amsterdam-Noord serveren vrijwilligers elke werkdag een warme lunch voor maar €2. Een huisgemaakte middagmaaltijd aan lange tafels, samen met buurtgenoten.
+  Let op: Reserveren vóór 10:00 via 020-2382971.
+  Website: https://huisvandewijknoord.nl/locatie/de-meeuw/
+- **Tijdsbestek (Huis van de Wijk De Meeuw)** — Motorwal 300, 1021 PH Amsterdam — Prijs: €3 — Wanneer: Vrijdagen, geserveerd om 18:00
+  Op vrijdagavond serveert Tijdsbestek in Huis van de Wijk De Meeuw een driegangenmenu dat helemaal is gemaakt van gered voedsel. Lekker eten dat anders verloren was gegaan, voor maar €3.
+  Let op: Reserveren is niet nodig, loop gewoon binnen.
+  Website: https://huisvandewijknoord.nl/locatie/de-meeuw/
 
 ### Stadsdeel Nieuw-West (15 plekken)
 
