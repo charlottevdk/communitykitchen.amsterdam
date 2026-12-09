@@ -1096,6 +1096,7 @@ body[data-view="about"] .view-switch{display:none!important}
   transition:border-color .15s var(--ease),box-shadow .15s var(--ease),transform .15s var(--ease);
 }
 .media-item:hover{border-color:var(--accent);box-shadow:var(--shadow-sm);transform:translateY(-1px)}
+.media-item .media-img{width:100%;height:auto;border-radius:8px;display:block}
 .media-outlet{
   font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);
 }
@@ -1617,6 +1618,18 @@ var MEDIA_MENTIONS = [
     dateNl: "1 december 2026",
     dateEn: "1 December 2026",
     url: "https://www.rodi.nl/amsterdam-nieuw-west/nieuws/514137/waar-in-nieuw-west-kun-je-gezellig-en-bijna-gratis-eten-"
+  },
+  {
+    outlet: "Wijkkrant Zuid",
+    titleNl: "Gratis en goedkoop eten in Zuid",
+    titleEn: "Free and cheap eating in Zuid",
+    quoteNl: "\u201cHet viertal controleerde alle plekken zelf.\u201d",
+    quoteEn: "\u201cThe four of them checked every spot themselves.\u201d",
+    dateNl: "8 december 2026",
+    dateEn: "8 December 2026",
+    url: "wijkkrant-zuid.png",
+    img: "wijkkrant-zuid.png"
+  }
   }
   /* Nieuw media-kanaal toevoegen? Kopieer bovenstaand blokje, zet een komma na } en vul de gegevens in. */
 ];
@@ -3276,6 +3289,14 @@ function renderMediaMentions(){
     a.href = item.url;
     a.target = '_blank';
     a.rel = 'noopener';
+    if(item.img){
+      var im = document.createElement('img');
+      im.className = 'media-img';
+      im.src = item.img;
+      im.alt = item.outlet + ': ' + (lang === 'nl' ? item.titleNl : (item.titleEn || item.titleNl));
+      im.loading = 'lazy';
+      a.appendChild(im);
+    }
     a.setAttribute('data-track', 'media_click_' + (idx + 1) + '_' + item.outlet.toLowerCase().replace(/[^a-z0-9]+/g, '_'));
 
     var out = document.createElement('span');
