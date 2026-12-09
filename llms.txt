@@ -1,6 +1,6 @@
 # Community Kitchen Amsterdam
 
-> Eetkaart van Amsterdam: 83 community kitchens, buurtkeukens, restaurants en voedselmarkten waar je gratis of goedkoop lekker en gezond kunt eten, vaak samen met buurtgenoten. Een project van studenten van de Hogeschool van Amsterdam voor De Maatschappij Ben Jij (groep E).
+> Eetkaart van Amsterdam: 88 community kitchens, buurtkeukens, restaurants en voedselmarkten waar je gratis of goedkoop lekker en gezond kunt eten, vaak samen met buurtgenoten. Een project van studenten van de Hogeschool van Amsterdam voor De Maatschappij Ben Jij (groep E).
 
 Website: https://communitykitchenamsterdam.nl
 
@@ -8,7 +8,7 @@ Website: https://communitykitchenamsterdam.nl
 
 Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op naam, gerecht of adres, filteren op dag, maaltijd (ontbijt, lunch, diner, 3 gangen, koffie & thee, boodschappen), voorkeur (vegan, vegetarisch), prijs en stadsdeel, en de route naar een plek opvragen. Controleer vooraf altijd even de website van de plek zelf voor de actuele openingstijden en reserveren.
 
-## Alle plekken (83)
+## Alle plekken (88)
 
 ### Stadsdeel Centrum (8 plekken)
 
@@ -174,7 +174,7 @@ Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op na
   Let op: Maaltijdpakketten. Aanmelden vooraf via telefoon, deelname na bevestiging door Vereniging Aicha: 06 84 29 17 96
   Website: https://www.wijkconnect.com/amsterdam/organisaties/9340/kraaipan/agenda/20322/de-pakketten-van-aicha-ali
 
-### Stadsdeel Noord (8 plekken)
+### Stadsdeel Noord (13 plekken)
 
 - **BuurtBuik Noord** — Heimansweg 33, 1031 TZ Amsterdam — Prijs: Gratis — Wanneer: Dinsdagen 19:00–20:00
   In Amsterdam Noord redden buurtvrijwilligers goed eten van de afvalbak en koken er samen iets lekkers van. Het menu is altijd een verrassing en iedereen mag mee-eten.
@@ -206,11 +206,15 @@ Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op na
   In Huis van de Wijk De Meeuw in Amsterdam-Noord serveren vrijwilligers elke werkdag een warme lunch voor maar €2. Een huisgemaakte middagmaaltijd aan lange tafels, samen met buurtgenoten.
   Let op: Reserveren vóór 10:00 via 020-2382971.
   Website: https://huisvandewijknoord.nl/locatie/de-meeuw/
-- **Tijdsbestek (Huis van de Wijk De Meeuw)** — Motorwal 300, 1021 PH Amsterdam — Prijs: €3 — Wanneer: Vrijdagen, geserveerd om 18:00
-  Op vrijdagavond serveert Tijdsbestek in Huis van de Wijk De Meeuw een driegangenmenu dat helemaal is gemaakt van gered voedsel. Lekker eten dat anders verloren was gegaan, voor maar €3.
+- **Tijdbank Restaurant (Huis van de Wijk De Meeuw)** — Motorwal 300, 1021 PH Amsterdam — Prijs: €2 — Wanneer: Vrijdagen 17:30–19:00
+  Op vrijdagavond serveert Tijdbank Restaurant in Huis van de Wijk De Meeuw een maaltijd die is gemaakt van gered voedsel. Lekker eten dat anders verloren was gegaan, voor maar €2.
   Let op: Reserveren is niet nodig, loop gewoon binnen.
   Website: https://huisvandewijknoord.nl/locatie/de-meeuw/
-
+- **Lunch in de Banne (Huis van de Wijk De Banne)** — Bezaanjachtplein 243, 1034 CR Amsterdam — Prijs: Prijs niet vermeld — Wanneer: Woensdagen en zaterdagen 09:30–15:00
+- **Buurt aan Tafel (Buurtkamer Zuideinde 369)** — Zuideinde 369, 1035 PE Amsterdam — Prijs: €6 — Wanneer: Woensdagen 18:00–20:00
+- **Buurtmaaltijd De Driehoek (Lenie's keuken)** — Waddenweg 116, 1025 PX Amsterdam — Prijs: €5 — Wanneer: Maandagen, aan tafel 17:00
+- **Volkskeuken (De Ceuvel)** — Korte Papaverweg 4, Amsterdam-Noord — Prijs: Op donatiebasis — Wanneer: Maandagen, inloop 18:00, buffet 18:30–20:00
+- **Buurtmaaltijd De VerbroederIJ** — Johan van Hasseltweg 21, 1021 KN Amsterdam — Prijs: €10 — Wanneer: Maandelijks, maandagen 18:30–20:30
 ### Stadsdeel Nieuw-West (15 plekken)
 
 - **BuurtBuik - Geuzenveld** — Aalbersestraat 248, 1067 GM Amsterdam — Prijs: Gratis — Wanneer: Zondagen 13:00–13:30
