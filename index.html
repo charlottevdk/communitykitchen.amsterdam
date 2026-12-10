@@ -670,10 +670,10 @@ h1 em{
 .leg-ico--doubt{width:17px;height:17px;border-radius:50%;background:#EC0000;color:#FFFFFF;font-size:11px;font-weight:800}
 .cat-legend{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;margin-top:12px;padding:10px 14px;background:var(--surface);border:1.5px solid var(--cream);border-radius:var(--radius);font-size:13px;color:var(--ink2)}
 .cat-leg-item{display:inline-flex;align-items:center;gap:7px;font-weight:600;color:var(--ink)}
-.legend-toggle{display:none}
+
 @media (max-width:767px){
-  .legend-toggle{display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:13px;font-weight:800;color:var(--accent);background:none;border:0;cursor:pointer;padding:6px 2px;flex:none}
-  .map-legend.legend-collapsed .legend-items{display:none}
+  
+
 }
 
 /* ---------- back-to-top, toast & mobile switch ---------- */
@@ -1370,7 +1370,7 @@ body[data-view="about"] .view-switch{display:none!important}
 
       <div class="active-row" id="active-row" hidden></div>
       <div class="cat-legend" id="cat-legend" aria-label="Legenda categorieën">
-        <span class="cat-leg-item" id="leg2-item-meal"><span class="leg-ico" aria-hidden="true">🍽</span><span id="leg2-cat-meal">Echte maaltijd (69)</span></span>
+        <span class="cat-leg-item" id="leg2-item-meal"><span class="leg-ico" aria-hidden="true">🍽</span><span id="leg2-cat-meal">Echte maaltijd (80)</span></span>
         <span class="cat-leg-item" id="leg2-item-coffee"><span class="leg-ico" aria-hidden="true">☕</span><span id="leg2-cat-coffee">Koffie &amp; thee (2)</span></span>
         <span class="cat-leg-item" id="leg2-item-groceries"><span class="leg-ico" aria-hidden="true">🧺</span><span id="leg2-cat-groceries">Boodschappen (19)</span></span>
         <span class="cat-leg-item" id="leg2-item-activity"><span class="leg-ico" aria-hidden="true">🎲</span><span id="leg2-cat-activity">Activiteit (8)</span></span>
@@ -1385,10 +1385,9 @@ body[data-view="about"] .view-switch{display:none!important}
         <div class="map-fallback" id="map-fallback">De kaart kon niet laden; de volledige lijst met adressen en routes staat hieronder.</div>
         <div class="map-hint" id="map-hint" aria-hidden="true">Klik om de kaart te gebruiken</div>
         <div class="map-legend" id="map-legend">
-          <button type="button" class="legend-toggle" id="legend-toggle" aria-expanded="true" aria-controls="legend-items">Legenda</button>
           <div class="legend-items" id="legend-items">
             <span class="legend-title" id="leg-title">Legenda:</span>
-            <span class="legend-item" id="leg-item-meal"><span class="leg-ico" aria-hidden="true">🍽</span><span id="leg-cat-meal">Echte maaltijd (69)</span></span>
+            <span class="legend-item" id="leg-item-meal"><span class="leg-ico" aria-hidden="true">🍽</span><span id="leg-cat-meal">Echte maaltijd (80)</span></span>
             <span class="legend-item" id="leg-item-coffee"><span class="leg-ico" aria-hidden="true">☕</span><span id="leg-cat-coffee">Koffie &amp; thee (2)</span></span>
             <span class="legend-item" id="leg-item-groceries"><span class="leg-ico" aria-hidden="true">🧺</span><span id="leg-cat-groceries">Boodschappen (19)</span></span>
             <span class="legend-item" id="leg-item-activity"><span class="leg-ico" aria-hidden="true">🎲</span><span id="leg-cat-activity">Activiteit (8)</span></span>
@@ -1433,10 +1432,6 @@ body[data-view="about"] .view-switch{display:none!important}
     </div>
 
     <div class="filter-meta">
-      <div class="count-bar">
-        <p class="count-line" aria-live="polite"><b id="count">109 plekken</b> <span id="count-note"></span> <button type="button" class="clear-btn" id="clear" hidden>Wis filters</button></p>
-        <button type="button" class="toggle-all-btn" id="toggle-all-districts">Alles uitklappen</button>
-      </div>
       <div class="nearby-banner" id="nearby-banner" hidden><span id="nearby-text"></span><button class="clear-btn" id="addr-clear" type="button">Wis adres</button></div>
       <p class="search-msg" id="search-msg" role="status" aria-live="polite"></p>
     </div>
@@ -2496,16 +2491,16 @@ function render(){
     currentPlaces.push({label:p.name, venue:p.name, address:p.address, locality:'Amsterdam', lat:p.lat, lng:p.lng, place:p, num:num, dist:(userLoc ? distById[p.id] : null)});
   });
 
-  countEl.textContent = visible.length + ' ' + (visible.length===1 ? T('placeWord') : T('placesWord'));
+  if(countEl) countEl.textContent = visible.length + ' ' + (visible.length===1 ? T('placeWord') : T('placesWord'));
   var panelDone = document.getElementById('panel-done');
   if(panelDone) panelDone.textContent = T('showResults') + ' ' + visible.length + ' ' + (visible.length===1 ? T('placeWord') : T('placesWord'));
   var notes = [];
   var DAYL = lang==='nl' ? DAY_NL : DAY_EN;
   var selDays = DAY_KEYS.filter(function(d){ return state.days[d]; });
   if(selDays.length) notes.push(T('openOn') + ' ' + selDays.map(function(d){ return DAYL[d]; }).join(' / '));
-  countNote.textContent = notes.length ? '· ' + notes.join(' · ') : '';
+  if(countNote) countNote.textContent = notes.length ? '· ' + notes.join(' · ') : '';
   var anyFilter = state.q || activeCount() > 0;
-  clearBtn.hidden = !anyFilter;
+  if(clearBtn) clearBtn.hidden = !anyFilter;
   emptyEl.style.display = visible.length ? 'none' : 'block';
   if(!visible.length) renderEmptySuggestions();
   syncToggleAllBtn();
@@ -3363,7 +3358,7 @@ function clearAll(){
   ['f-cat-all','f-cat-meal','f-cat-coffee','f-cat-groceries','f-cat-activity','f-walkin','f-breakfast','f-lunch','f-diner','f-course','f-coffee','f-groceries','f-vegan','f-vegetarian'].concat(DAY_KEYS.map(function(d){ return 'f-day-'+d; })).concat(DIST_KEYS.map(function(k){ return 'f-dist-'+k; })).forEach(function(id){ document.getElementById(id).setAttribute('aria-pressed','false'); });
   render();
 }
-clearBtn.addEventListener('click', clearAll);
+if(clearBtn) clearBtn.addEventListener('click', clearAll);
 document.getElementById('clear-panel').addEventListener('click', clearAll);
 document.getElementById('empty-clear').addEventListener('click', clearAll);
 
