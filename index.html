@@ -668,6 +668,9 @@ h1 em{
 .doubt-text{font-size:13.5px;line-height:1.5;color:#8A1A12;background:#FDF0EE;border-left:3px solid #EC0000;border-radius:6px;padding:9px 12px;margin:10px 0 0}
 .leg-ico{font-size:15px;line-height:1;display:inline-flex;align-items:center;justify-content:center;flex:none}
 .leg-ico--doubt{width:17px;height:17px;border-radius:50%;background:#EC0000;color:#FFFFFF;font-size:11px;font-weight:800}
+.leg-pill{display:inline-flex;align-items:center;border-radius:var(--radius-pill);padding:2px 10px;font-size:12px;font-weight:800}
+.leg-pill--free{background:var(--accent);color:#FFFFFF}
+.leg-pill--paid{background:var(--cream-soft);color:var(--ink);border:1px solid var(--cream)}
 .cat-legend{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;margin-top:12px;padding:10px 14px;background:var(--surface);border:1.5px solid var(--cream);border-radius:var(--radius);font-size:13px;color:var(--ink2)}
 .cat-leg-item{display:inline-flex;align-items:center;gap:7px;font-weight:600;color:var(--ink)}
 
@@ -1369,13 +1372,6 @@ body[data-view="about"] .view-switch{display:none!important}
       </div>
 
       <div class="active-row" id="active-row" hidden></div>
-      <div class="cat-legend" id="cat-legend" aria-label="Legenda categorieën">
-        <span class="cat-leg-item" id="leg2-item-meal"><span class="leg-ico" aria-hidden="true">🍽</span><span id="leg2-cat-meal">Echte maaltijd (80)</span></span>
-        <span class="cat-leg-item" id="leg2-item-coffee"><span class="leg-ico" aria-hidden="true">☕</span><span id="leg2-cat-coffee">Koffie &amp; thee (2)</span></span>
-        <span class="cat-leg-item" id="leg2-item-groceries"><span class="leg-ico" aria-hidden="true">🧺</span><span id="leg2-cat-groceries">Boodschappen (19)</span></span>
-        <span class="cat-leg-item" id="leg2-item-activity"><span class="leg-ico" aria-hidden="true">🎲</span><span id="leg2-cat-activity">Activiteit (8)</span></span>
-        <span class="cat-leg-item" id="leg2-item-doubt"><span class="leg-ico leg-ico--doubt" aria-hidden="true">?</span><span id="leg2-cat-doubt">Twijfelgeval (1)</span></span>
-      </div>
     </div>
 
     <!-- Interactieve kaart + legenda -->
@@ -1391,7 +1387,7 @@ body[data-view="about"] .view-switch{display:none!important}
             <span class="legend-item" id="leg-item-coffee"><span class="leg-ico" aria-hidden="true">☕</span><span id="leg-cat-coffee">Koffie &amp; thee (2)</span></span>
             <span class="legend-item" id="leg-item-groceries"><span class="leg-ico" aria-hidden="true">🧺</span><span id="leg-cat-groceries">Boodschappen (19)</span></span>
             <span class="legend-item" id="leg-item-activity"><span class="leg-ico" aria-hidden="true">🎲</span><span id="leg-cat-activity">Activiteit (8)</span></span>
-            <span class="legend-item" id="leg-item-doubt"><span class="leg-ico leg-ico--doubt" aria-hidden="true">?</span><span id="leg-cat-doubt">Twijfelgeval (1)</span></span>
+            <span class="legend-item" id="leg-item-doubt"><span class="leg-ico leg-ico--doubt" aria-hidden="true">?</span><span id="leg-cat-doubt">Twijfelgeval (1)</span></span> <span class="leg-pill leg-pill--free" id="leg-free">Gratis</span> <span class="leg-pill leg-pill--paid" id="leg-paid">Betaald</span>
           </div>
           <span class="legend-note" id="leg-note">Klik op een pin voor tijden & route</span>
         </div>
@@ -1705,7 +1701,7 @@ nl:{
   statToday:"open vandaag",
   statDistricts:"stadsdelen",
   legTitle:"Legenda:", legFree:"Gratis",
-  legPaid:"Lage prijs / betaalbaar",
+  legPaid:"Betaald",
   legSel:"Geselecteerd",
   legNote:"Klik op een pin voor tijden & route",
   catMeal:"Echte maaltijd",
@@ -1855,7 +1851,7 @@ en:{
   statToday:"open today",
   statDistricts:"districts",
   legTitle:"Legend:", legFree:"Free",
-  legPaid:"Low-cost / affordable",
+  legPaid:"Paid",
   legSel:"Selected",
   legNote:"Click a pin for times & route",
   catMeal:"Real meal",
@@ -3528,7 +3524,7 @@ function applyLang(){
   setRich('lede', RICH[lang].lede);
   var todayShort = (lang === 'nl' ? DAY_SHORT_NL : DAY_SHORT_EN)[TODAY_KEY];
   setText('stat-places', T('statPlaces')); setText('stat-free', T('statFree')); setText('stat-today', T('statToday') + ' (' + todayShort + ')'); setText('stat-districts', T('statDistricts'));
-  setText('leg-title', T('legTitle')); setText('leg-note', T('legNote')); syncCatLegend();
+  setText('leg-title', T('legTitle')); setText('leg-note', T('legNote')); setText('leg-free', T('legFree')); setText('leg-paid', T('legPaid')); syncCatLegend();
   setText('howto-heading', T('howtoHeading'));
   setText('trust-1', T('trust1')); setText('trust-2', T('trust2')); setText('trust-about-link', T('trustAboutLink'));
   setText('share-wa-label', T('shareWaLabel')); setText('copy-link-label', T('copyLinkLabel')); setText('print-list-label', T('printListLabel'));
