@@ -1,16 +1,16 @@
 # Community Kitchen Amsterdam
 
-> Eetkaart van Amsterdam: 88 community kitchens, buurtkeukens, restaurants en voedselmarkten waar je gratis of goedkoop lekker en gezond kunt eten, vaak samen met buurtgenoten. Een project van studenten van de Hogeschool van Amsterdam voor De Maatschappij Ben Jij (groep E).
+> Eetkaart van Amsterdam: 109 community kitchens, buurtkeukens, restaurants en voedselmarkten waar je gratis of goedkoop lekker en gezond kunt eten, vaak samen met buurtgenoten. Een project van studenten van de Hogeschool van Amsterdam voor De Maatschappij Ben Jij (groep E).
 
 Website: https://communitykitchenamsterdam.nl
 
 ## Zo werkt het
 
-Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op naam, gerecht of adres, filteren op dag, maaltijd (ontbijt, lunch, diner, 3 gangen, koffie & thee, boodschappen), voorkeur (vegan, vegetarisch), prijs en stadsdeel, en de route naar een plek opvragen. Controleer vooraf altijd even de website van de plek zelf voor de actuele openingstijden en reserveren.
+Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op naam, gerecht of adres, filteren op dag, maaltijd (ontbijt, lunch, diner, 3 gangen, koffie & thee, boodschappen), voorkeur (vegan, vegetarisch), prijs en stadsdeel, en de route naar een plek opvragen. Controleer vooraf altijd even de website van de plek zelf voor de actuele openingstijden en reserveren. Elke plek heeft een categorie met een eigen kleur op de kaart: echte maaltijd (teal), koffie & thee (zwart), boodschappen (oker) en activiteit (open pin). Een rood vraagteken betekent dat de vermelding een twijfelgeval is — check dan even vóór je gaat.
 
-## Alle plekken (88)
+## Alle plekken (109)
 
-### Stadsdeel Centrum (8 plekken)
+### Stadsdeel Centrum (9 plekken)
 
 - **BuurtBuik – The Claverhuis** — Elandsgracht 70, 1016 TX Amsterdam — Prijs: Gratis — Wanneer: Zaterdagen 12:00–14:00
   Midden in het centrum koken vrijwilligers bij The Claverhuis een maaltijd van eten dat supermarkten en groenteboeren over hebben. Schuif aan voor lekker eten en een goed gesprek.
@@ -45,7 +45,12 @@ Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op na
   Let op: Kijk op Instagram voor het schema en reserveren. De eigen website vermeldt de soep niet; het maandelijkse schema staat op Instagram.
   Website: https://www.instagram.com/boomsspijker/
 
-### Stadsdeel Zuid (7 plekken)
+- **Wijkcentrum d'Oude Stadt** — Kerkstraat 123, 1017 GE Amsterdam — Prijs: Prijs niet vermeld — Wanneer: Di–do 10:00–17:00, ma & vr 13:30–17:00; schaken vr 13:30–16:30; Franse les wo-avond
+  Wijkcentrum d'Oude Stadt is een ontmoetingsplek in de Kerkstraat: Franse les op woensdagavond, schaakmiddag op vrijdag, juridisch spreekuur op donderdag en koffie/thee-inloop. Er is geen vaste maaltijd — wel af en toe soep bij een evenement.
+  Let op: Koffie/thee-inloop; geen vaste maaltijd.
+  Website: https://oudestadt.nl/
+
+### Stadsdeel Zuid (18 plekken)
 
 - **BuurtBuik - Buitenveldert** — Arent Janszoon Ernststraat 112, 1082 LP Amsterdam — Prijs: Gratis — Wanneer: Elke 2e zaterdag 12:00–14:00 (zie de data op de website)
   Vrijwilligers en buurtgenoten koken in Buitenveldert samen een gezonde maaltijd van gered voedsel. Wat er op tafel komt, is elke keer een verrassing, dus schuif gezellig aan.
@@ -75,6 +80,46 @@ Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op na
   De Keukenprinsessen zijn vier vrouwen die in het Huis van de Wijk De Pijp een lunch koken voor de buurt. Schuif aan en proef hoe gezellig De Pijp smaakt.
   Let op: Reserveren via 020 570 96 40.
   Website: https://zuid.combiwelbuurtwerk.nl/zuid-huis-van-de-wijk-de-pijp/
+
+- **Samen soep eten** — Rijnstraat 58, 1078 RD Amsterdam — Prijs: Prijs niet vermeld — Wanneer: Maandagen 11:30–12:00 & vrijdagen 11:30–12:30
+  In buurtkamer Rijn 58 in de Rivierenbuurt eet je op maandag en vrijdag samen een kop soep met buurtgenoten. Schuif aan, eet mee en blijf nog even hangen voor een praatje.
+  Let op: De prijs van de soep staat niet vermeld; vraag het in de buurtkamer.
+  Website: https://dynamo-amsterdam.nl/locatie/rijn-58/
+- **Buurtlunch Menno (maandag)** — Noordhollandstraat 17B, 1081 AS Amsterdam — Prijs: €4,50 — Wanneer: Maandagen 12:30–13:30
+  Elke maandag serveert buurtkamer Menno in Buitenveldert een warme buurtlunch voor €4,50. Eet mee met buurtgenoten aan tafel.
+  Website: https://dynamo-amsterdam.nl/locatie/menno/
+- **Menno buurtrestaurant (mee-eten)** — Noordhollandstraat 17B, 1081 AS Amsterdam — Prijs: €9,50 — Wanneer: Woensdagen & vrijdagen 16:30–18:00 (inloop vanaf 16:50, maaltijd om 17:10)
+  In buurtrestaurant Menno koken vrijwilligers een verse, gezonde 2-gangen maaltijd. Reserveer en eet gezellig mee aan tafel met andere buurtbewoners.
+  Let op: Graag aanmelden vóór 11:00 uur dezelfde dag. Betalen alleen per pin.
+  Website: https://dynamo-amsterdam.nl/locatie/menno/
+- **Buurtlunch Menno (donderdag)** — Noordhollandstraat 17B, 1081 AS Amsterdam — Prijs: €4,50 — Wanneer: Donderdagen 12:00–13:00
+  Elke donderdag serveert buurtkamer Menno in Buitenveldert een warme lunch mét toetje voor €4,50. Eet mee met buurtgenoten aan tafel.
+  Website: https://dynamo-amsterdam.nl/locatie/menno/
+- **Buurtrestaurant (Buurtkamer Rivierenhuis)** — President Kennedylaan 657B, 1079 MN Amsterdam — Prijs: €2 — Wanneer: Dinsdagen 17:00–18:00
+  Elke dinsdag koken de Basement Chefs van de RAI een betaalbare buurtmaaltijd in buurtkamer Rivierenhuis. Voor €2 schuif je aan bij buurtgenoten.
+  Let op: Aanmelden verplicht — bel of app 06 82 00 66 13 (ma, wo en do tussen 12:00 en 15:00). Aanmelden op de dag zelf kan niet.
+  Website: https://dynamo-amsterdam.nl/locatie/rivierenhuis/
+- **Verrassingslunch & spelletjes (Rivierenhuis)** — President Kennedylaan 657B, 1079 MN Amsterdam — Prijs: €2 — Wanneer: Woensdagen 12:00–14:30
+  Elke woensdag is er in buurtkamer Rivierenhuis een verrassingslunch met aansluitend gezelschapsspelletjes. Voor €2 lunch je mee en speel je een spelletje met buurtgenoten.
+  Let op: Aanmelden voor de lunch is verplicht, via Mary (06 44 50 30 40).
+  Website: https://dynamo-amsterdam.nl/locatie/rivierenhuis/
+- **Soep op de hoek bij buurtkamer Ernst** — Arent Janszoon Ernststraat 112, 1082 LP Amsterdam — Prijs: Gratis — Wanneer: Dinsdagen 12:00–13:30
+  Elke dinsdag schenkt buurtkamer Ernst gratis soep voor de buurt — tijdelijk in Huis van de Wijk Buitenveldert, omdat buurtkamer Ernst verbouwd wordt. Kom langs voor een warme kop soep en een praatje — op is op.
+  Let op: Gratis, op is op. Buurtkamer Ernst wordt verbouwd tot juni 2027; de soep wordt tijdelijk geschonken in Huis van de Wijk Buitenveldert, Arent Janszoon Ernststraat 112.
+  Website: https://dynamo-amsterdam.nl/locatie/ernst/
+- **Buurtlunch (Goudestein)** — Landskroon 90, 1081 CD Amsterdam — Prijs: €2 — Wanneer: Woensdagen 12:00–13:00
+  Elke woensdag serveert buurtkamer Goudestein in Buitenveldert een buurtlunch voor €2. Eet mee met buurtgenoten in het buurtgebouw met kringloop.
+  Website: https://dynamo-amsterdam.nl/locatie/goudestein/
+- **Buurtlunch (Rivierenhuis)** — President Kennedylaan 657B, 1079 MN Amsterdam — Prijs: €1 — Wanneer: Vrijdagen 12:00–13:30
+  Elke vrijdag is er in buurtkamer Rivierenhuis een buurtlunch voor maar €1. Schuif aan bij buurtgenoten in de Rivierenbuurt.
+  Website: https://dynamo-amsterdam.nl/locatie/rivierenhuis/
+- **Menno buurtrestaurant (afhalen)** — Noordhollandstraat 17B, 1081 AS Amsterdam — Prijs: €7,50 — Wanneer: Woensdagen & vrijdagen 16:30–17:30
+  Bij de sociale afhaaltafel van buurtrestaurant Menno neem je een verse, gezonde maaltijd mee naar huis voor €7,50. De vrijwilligers koken met liefde — ontmoet andere buurtbewoners bij het afhalen.
+  Let op: Graag aanmelden vóór 11:00 uur dezelfde dag. Betalen alleen per pin.
+  Website: https://dynamo-amsterdam.nl/locatie/menno/
+- **Buurtmaaltijd (Rijn 58)** — Rijnstraat 58, 1078 RD Amsterdam — Prijs: €2 — Wanneer: Woensdagen 17:00–18:00
+  Elke woensdag is er in buurtkamer Rijn 58 een buurtmaaltijd voor €2. Eet mee met buurtgenoten in de gezellige buurtkamer aan de Rijnstraat.
+  Website: https://dynamo-amsterdam.nl/locatie/rijn-58/
 
 ### Stadsdeel West (11 plekken)
 
@@ -124,7 +169,7 @@ Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op na
   Let op: Twee gangen €13,50, of €9,50 met een Stadspas. Met een Stadspas krijg je ook 25% korting op de lunchkaart. Reserveren via info@buurtboerderij.nl of 020 337 6820.
   Website: https://www.buurtboerderij.nl/nl/eten-drinken
 
-### Stadsdeel Oost (12 plekken)
+### Stadsdeel Oost (21 plekken)
 
 - **BuurtBuik Oost** — Javastraat 118, 1094 HP Amsterdam — Prijs: Gratis — Wanneer: Maandagen 17:15–18:30
   BuurtBuik Oost haalt eten op bij winkels en horeca en kookt er met buurtgenoten een gezonde maaltijd van. Schuif aan en eet gezellig mee met je buren.
@@ -173,6 +218,43 @@ Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op na
   Bij vereniging Aicha in Kraaipan haal je een maaltijdpakket op dat met zorg is samengesteld. Een warm buurtinitiatief van en voor bewoners van de Transvaalbuurt.
   Let op: Maaltijdpakketten. Aanmelden vooraf via telefoon, deelname na bevestiging door Vereniging Aicha: 06 84 29 17 96
   Website: https://www.wijkconnect.com/amsterdam/organisaties/9340/kraaipan/agenda/20322/de-pakketten-van-aicha-ali
+
+- **Koffiekamer voor Turkse vrouwen** — Hofmeyrstraat 67, 1091 LX Amsterdam — Prijs: Prijs niet vermeld — Wanneer: Maandagen 13:00–15:00
+  Koffiekamer in buurthuis Kraaipan: elke maandagmiddag koffie en thee met hapjes, vooral voor Turkse vrouwen uit de buurt.
+  Let op: Koffie en thee met hapjes; geen volledige maaltijd.
+  Website: https://ontdek020.nl/oost/agenda/20311/koffiekamer-voor-turkse-vrouwen
+- **Mannen van Oost** — Kramatplantsoen 101H, 1095 LB Amsterdam — Prijs: Gratis — Wanneer: Donderdagen 11:00–11:30
+  Koffie en ontmoeting voor mannen in Flevopoort, elke donderdagochtend. Gratis, geen aanmelding nodig.
+  Let op: Gratis koffieochtend voor mannen.
+  Website: https://ontdek020.nl/oost/agenda/33495/mannen-van-oost
+- **Ontmoetingsmiddag Marokkaanse vrouwen** — Hofmeyrstraat 67, 1091 LX Amsterdam — Prijs: Prijs niet vermeld — Wanneer: Maandagen 15:00–18:00 & donderdagen 13:30–17:30
+  Ontmoetingsmiddag in buurthuis Kraaipan voor Marokkaanse vrouwen: samen koken en eten, op maandag- en donderdagmiddag.
+  Let op: Voor Marokkaanse vrouwen; samen koken en eten.
+  Website: https://ontdek020.nl/oost/agenda/20312/ontmoetingsmiddag-marokkaanse-vrouwen
+- **Chinees (Kantonees) ontmoetingsmiddag** — Hofmeyrstraat 67, 1091 LX Amsterdam — Prijs: Prijs niet vermeld — Wanneer: Vrijdagen 13:00–17:00 & zondagen 10:00–17:00
+  Ontmoetingsmiddag in buurthuis Kraaipan: mahjong spelen en daarna samen eten, op vrijdagmiddag en zondag.
+  Let op: Mahjong en daarna samen eten.
+  Website: https://ontdek020.nl/oost/agenda/20321/chinees-kantonees-ontmoetingsmiddag
+- **Kookgroep 'Gezond aan tafel'** — Ed Pelsterpark 8, 1087 EJ Amsterdam — Prijs: Prijs niet vermeld — Wanneer: Donderdagen 13:00–16:00
+  Kookgroep in Buurtkamer IJburg: elke donderdagmiddag samen gezond koken en proeven.
+  Let op: Samen koken en proeven; geen geserveerde maaltijd.
+  Website: https://ontdek020.nl/oost/agenda/21019/kookgroep-gezond-aan-tafel
+- **Kookworkshops (Kookshop)** — Ed Pelsterpark 8, 1087 EJ Amsterdam — Prijs: Prijs niet vermeld — Wanneer: Zaterdagen 13:00–16:00
+  Kookworkshops in Buurtkamer IJburg, onder meer glutenvrij koken, op zaterdagmiddag.
+  Let op: Workshop, onder meer glutenvrij koken.
+  Website: https://ontdek020.nl/oost/agenda/21044/kookshop
+- **Creatief handwerken voor vrouwen** — Ed Pelsterpark 8, 1087 EJ Amsterdam — Prijs: Prijs niet vermeld — Wanneer: Woensdagen 13:00–16:00
+  Handwerken in Buurtkamer IJburg voor vrouwen, op woensdagmiddag; twee keer per maand wordt er samen gekookt.
+  Let op: Voor vrouwen; twee keer per maand samen koken.
+  Website: https://ontdek020.nl/oost/agenda/28790/buurttafel
+- **Tuinen van de Egel** — Makassarplein 1, 1095 RP Amsterdam — Prijs: Prijs niet vermeld — Wanneer: Woensdagen 17:00–19:00
+  Haal je groentepakket op bij de Tuinen van de Egel, op woensdagavond. Alleen met een abonnement — er wordt hier geen maaltijd geserveerd.
+  Let op: Groentepakket ophalen met een abonnement.
+  Website: https://ontdek020.nl/oost/agenda/32630/tuinen-van-de-egel
+- **Samen oud worden met Marokkaanse ouderen** — Dynamo Dapperhuis, Eerste Van Swindenstraat 511, Amsterdam — Prijs: Gratis — Wanneer: Woensdagen 10:00–12:00
+  Inloop en ontmoeting voor Marokkaanse ouderen en mantelzorgers in het Dapperhuis, op woensdagochtend. Georganiseerd door Stichting Prachtvrouwen. Gratis.
+  Let op: Voor Marokkaanse ouderen en mantelzorgers.
+  Website: https://ontdek020.nl/oost/agenda/26557/moestuinworkshop-lunch
 
 ### Stadsdeel Noord (13 plekken)
 
@@ -279,7 +361,7 @@ Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op na
   Let op: Tijdens de kerstvakantie gesloten (18 december t/m 3 januari).
   Website: https://stichtingbuursaam.nl/buurtkeuken/
 
-### Stadsdeel Zuidoost (23 plekken)
+### Stadsdeel Zuidoost (22 plekken)
 
 - **Mensa Mensa** — Heidotistraat 94A, 1102 LD Amsterdam — Prijs: €5 voor een kleine maaltijd, €8 voor een grote maaltijd — Wanneer: Di-vr 10:00-19:30
   Een eethuis dat vindt dat gezond eten een basisvoorziening is, geen luxe. Stel je bord samen uit huisgemaakte gerechten met groente in de hoofdrol, en schuif gezellig aan.
@@ -302,11 +384,7 @@ Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op na
   Let op: Reserveer via 0900-900 30 30 (ma–vr 9:00–12:30).
   Website: https://www.restovanharte.nl/locaties/amsterdam
 
-## Contact en volgen
 
-- Instagram: https://www.instagram.com/communitykitchen.amsterdam/
-- TikTok: https://www.tiktok.com/@communitykitchen.amsterdam
-- Ken je een plek die ontbreekt? Tip ons via Instagram.
 - **Kleiklooster** — Kleiburg 29A, 1104 EA Amsterdam — Prijs: Prijs niet vermeld — Wanneer: Woensdagen 18:30
   Deze kleine leefgemeenschap in de Kleiburgflat in de Bijlmer ontvangt elke woensdag buurtbewoners aan tafel voor een vegetarische maaltijd. Samen eten en elkaar ontmoeten staan centraal.
   Let op: De gemeenschap houdt ook elke dag om 20:00 een avondgebed, waar iedereen welkom is.
@@ -357,9 +435,9 @@ Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op na
   Website: https://www.buurthuizenzuidoost.nl/index.php?id=3612
   Let op: Tosti’s (ham, kipfilet of kaas) €2; Surinaamse broodjes (o.a. kipkerrie, bakkeljauw en POM) vanaf €3.
   Website: https://www.buurthuizenzuidoost.nl/index.php?id=3024
-- **Maaltijd Wijkcentrum Kwakoe (Surinaams Smulparadijs)** — Elizabeth Cady Stantonplein 1, 1102 BL Amsterdam — Prijs: Vanaf €8 — Wanneer: Ma–vr 16:00–21:00
-  Op doordeweekse avonden serveert Surinaams Smulparadijs samen met PBAZO betaalbare Surinaamse maaltijden in wijkcentrum Kwakoe.
-  Let op: Maaltijden vanaf €8.
+- **Wijkcentrum Kwakoe** — Elizabeth Cady Stantonplein 1, 1102 BL Amsterdam — Prijs: Snacks vanaf €10 — Wanneer: Te checken
+  Buurthuis Kwakoe is vooral een ontmoetingsplek: er worden spelletjes gespeeld en buurtgenoten ontmoeten elkaar. Er is eten, maar alleen losse snacks — op 9 december 2026 zagen wij bijvoorbeeld kippenvleugels voor €10 en geen Surinaamse maaltijd.
+  Let op: Snacks vanaf €10 (gezien 9 dec 2026). Geen vaste maaltijd.
   Website: https://www.buurthuizenzuidoost.nl/index.php?id=3453
 - **Buurtontbijt Nellestein (Campanile Hotel)** — Loosdrechtdreef 3, 1108 AX Amsterdam — Prijs: €3 — Wanneer: Ma, do & vr 10:00–11:30
   Het buurtontbijt van Nellestein wordt geserveerd in het Campanile Hotel: stel je ontbijt zelf samen uit het buffet, reserveren is niet nodig.
@@ -377,3 +455,9 @@ Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op na
   Elke zaterdagmiddag serveert Kammies Krioro Kukru traditionele Surinaamse gerechten bij NoLIMIT.
   Let op: Traditionele Surinaamse gerechten vanaf €7,50. Contact: claudiakammeron@hotmail.com, 06 263 927 83.
   Website: https://www.buurthuizenzuidoost.nl/index.php?id=3063
+
+## Contact en volgen
+
+- Instagram: https://www.instagram.com/communitykitchen.amsterdam/
+- TikTok: https://www.tiktok.com/@communitykitchen.amsterdam
+- Ken je een plek die ontbreekt? Tip ons via Instagram.
