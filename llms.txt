@@ -1,6 +1,6 @@
 # Community Kitchen Amsterdam
 
-> Eetkaart van Amsterdam: 117 community kitchens, buurtkeukens, restaurants en voedselmarkten waar je gratis of goedkoop lekker en gezond kunt eten, vaak samen met buurtgenoten. Een project van studenten van de Hogeschool van Amsterdam voor De Maatschappij Ben Jij (groep E).
+> Eetkaart van Amsterdam: 116 community kitchens, buurtkeukens, restaurants en voedselmarkten waar je gratis of goedkoop lekker en gezond kunt eten, vaak samen met buurtgenoten. Een project van studenten van de Hogeschool van Amsterdam voor De Maatschappij Ben Jij (groep E).
 
 Website: https://communitykitchenamsterdam.nl
 
@@ -8,7 +8,7 @@ Website: https://communitykitchenamsterdam.nl
 
 Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op naam, gerecht of adres, filteren op dag, maaltijd (ontbijt, lunch, diner, 3 gangen, koffie & thee, boodschappen), voorkeur (vegan, vegetarisch), prijs en stadsdeel, en de route naar een plek opvragen. Controleer vooraf altijd even de website van de plek zelf voor de actuele openingstijden en reserveren. Elke plek heeft een categorie met een eigen kleur op de kaart: echte maaltijd (teal), koffie & thee (zwart), boodschappen (oker) en activiteit (open pin). Een rood vraagteken betekent dat de vermelding een twijfelgeval is — check dan even vóór je gaat.
 
-## Alle plekken (117)
+## Alle plekken (116)
 
 ### Stadsdeel Centrum (9 plekken)
 
@@ -171,7 +171,7 @@ Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op na
 
 ### Stadsdeel Oost (29 plekken)
 
-- **BuurtBuik Oost** — Javastraat 117, 1094 HP Amsterdam — Prijs: Gratis — Wanneer: Maandagen 17:15–18:30
+- **BuurtBuik Oost** — Javastraat 116, 1094 HP Amsterdam — Prijs: Gratis — Wanneer: Maandagen 17:15–18:30
   BuurtBuik Oost haalt eten op bij winkels en horeca en kookt er met buurtgenoten een gezonde maaltijd van. Schuif aan en eet gezellig mee met je buren.
   Let op: Reserveren niet nodig, wie het eerst komt, het eerst maalt.
   Website: https://buurtbuik.nl/amsterdam-oost
@@ -179,7 +179,7 @@ Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op na
   Bij woonlocatie Kastanjehof haal je gratis groenten, brood en andere boodschappen op. Blijf gerust hangen voor koffie, taart en muziek met buurtgenoten.
   Let op: Reserveren niet nodig.
   Website: https://degroenekans.nl/locaties/
-- **Eltheto** — Javastraat 117, 1094 HP Amsterdam — Prijs: Gratis — Wanneer: Ma/wo/vr 09:30–12:00
+- **Eltheto** — Javastraat 116, 1094 HP Amsterdam — Prijs: Gratis — Wanneer: Ma/wo/vr 09:30–12:00
   Een gastvrije buurtkerk waar iedereen welkom is om binnen te lopen voor koffie, thee en een praatje. In het aangrenzende eetlokaal staan pannenkoeken en lekkernijen op het menu.
   Let op: Wo: ook het buurtteam aanwezig.
   Website: https://www.elthetokerkamsterdam.nl
@@ -393,7 +393,7 @@ Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op na
   Let op: Tijdens de kerstvakantie gesloten (18 december t/m 3 januari).
   Website: https://stichtingbuursaam.nl/buurtkeuken/
 
-### Stadsdeel Zuidoost (22 plekken)
+### Stadsdeel Zuidoost (21 plekken)
 
 - **Mensa Mensa** — Heidotistraat 94A, 1102 LD Amsterdam — Prijs: €5 voor een kleine maaltijd, €8 voor een grote maaltijd — Wanneer: Di-vr 10:00-19:30
   Een eethuis dat vindt dat gezond eten een basisvoorziening is, geen luxe. Stel je bord samen uit huisgemaakte gerechten met groente in de hoofdrol, en schuif gezellig aan.
@@ -467,8 +467,6 @@ Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op na
   Website: https://www.buurthuizenzuidoost.nl/index.php?id=3612
   Let op: Tosti’s (ham, kipfilet of kaas) €2; Surinaamse broodjes (o.a. kipkerrie, bakkeljauw en POM) vanaf €3.
   Website: https://www.buurthuizenzuidoost.nl/index.php?id=3024
-- **Wijkcentrum Kwakoe** — Elizabeth Cady Stantonplein 1, 1102 BL Amsterdam — Prijs: Snacks vanaf €10 — Wanneer: Te checken
-  Buurthuis Kwakoe is vooral een ontmoetingsplek: er worden spelletjes gespeeld en buurtgenoten ontmoeten elkaar. Er is eten, maar alleen losse snacks — op 9 december 2026 zagen wij bijvoorbeeld kippenvleugels voor €10 en geen Surinaamse maaltijd.
   Let op: Snacks vanaf €10 (gezien 9 dec 2026). Geen vaste maaltijd.
   Website: https://www.buurthuizenzuidoost.nl/index.php?id=3453
 - **Buurtontbijt Nellestein (Campanile Hotel)** — Loosdrechtdreef 3, 1108 AX Amsterdam — Prijs: €3 — Wanneer: Ma, do & vr 10:00–11:30
