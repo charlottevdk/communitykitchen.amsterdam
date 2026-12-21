@@ -1,6 +1,6 @@
 # Community Kitchen Amsterdam
 
-> Eetkaart van Amsterdam: 118 community kitchens, buurtkeukens, restaurants en voedselmarkten waar je gratis of goedkoop lekker en gezond kunt eten, vaak samen met buurtgenoten. Een project van studenten van de Hogeschool van Amsterdam voor De Maatschappij Ben Jij (groep E).
+> Eetkaart van Amsterdam: 117 community kitchens, buurtkeukens, restaurants en voedselmarkten waar je gratis of goedkoop lekker en gezond kunt eten, vaak samen met buurtgenoten. Een project van studenten van de Hogeschool van Amsterdam voor De Maatschappij Ben Jij (groep E).
 
 Website: https://communitykitchenamsterdam.nl
 
@@ -8,7 +8,7 @@ Website: https://communitykitchenamsterdam.nl
 
 Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op naam, gerecht of adres, filteren op dag, maaltijd (ontbijt, lunch, diner, 3 gangen, koffie & thee, boodschappen), voorkeur (vegan, vegetarisch), prijs en stadsdeel, en de route naar een plek opvragen. Controleer vooraf altijd even de website van de plek zelf voor de actuele openingstijden en reserveren. Elke plek heeft een categorie met een eigen kleur op de kaart: echte maaltijd (teal), koffie & thee (zwart), boodschappen (oker) en activiteit (open pin). Een rood vraagteken betekent dat de vermelding een twijfelgeval is — check dan even vóór je gaat.
 
-## Alle plekken (118)
+## Alle plekken (117)
 
 ### Stadsdeel Centrum (9 plekken)
 
@@ -81,7 +81,7 @@ Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op na
   Let op: Reserveren via 020 570 96 40.
   Website: https://zuid.combiwelbuurtwerk.nl/zuid-huis-van-de-wijk-de-pijp/
 
-- **Samen soep eten** — Rijnstraat 58, 1078 RD Amsterdam — Prijs: Prijs niet vermeld — Wanneer: Maandagen 11:30–12:00 & vrijdagen 11:30–12:30
+- **Samen soep eten** — Rijnstraat 58, 1078 RD Amsterdam — Prijs: Prijs niet vermeld — Wanneer: Maandagen en vrijdagen 11:30–12:30
   In buurtkamer Rijn 58 in de Rivierenbuurt eet je op maandag en vrijdag samen een kop soep met buurtgenoten. Schuif aan, eet mee en blijf nog even hangen voor een praatje.
   Let op: De prijs van de soep staat niet vermeld; vraag het in de buurtkamer.
   Website: https://dynamo-amsterdam.nl/locatie/rijn-58/
@@ -169,9 +169,9 @@ Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op na
   Let op: Twee gangen €13,50, of €9,50 met een Stadspas. Met een Stadspas krijg je ook 25% korting op de lunchkaart. Reserveren via info@buurtboerderij.nl of 020 337 6820.
   Website: https://www.buurtboerderij.nl/nl/eten-drinken
 
-### Stadsdeel Oost (30 plekken)
+### Stadsdeel Oost (29 plekken)
 
-- **BuurtBuik Oost** — Javastraat 118, 1094 HP Amsterdam — Prijs: Gratis — Wanneer: Maandagen 17:15–18:30
+- **BuurtBuik Oost** — Javastraat 117, 1094 HP Amsterdam — Prijs: Gratis — Wanneer: Maandagen 17:15–18:30
   BuurtBuik Oost haalt eten op bij winkels en horeca en kookt er met buurtgenoten een gezonde maaltijd van. Schuif aan en eet gezellig mee met je buren.
   Let op: Reserveren niet nodig, wie het eerst komt, het eerst maalt.
   Website: https://buurtbuik.nl/amsterdam-oost
@@ -179,12 +179,10 @@ Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op na
   Bij woonlocatie Kastanjehof haal je gratis groenten, brood en andere boodschappen op. Blijf gerust hangen voor koffie, taart en muziek met buurtgenoten.
   Let op: Reserveren niet nodig.
   Website: https://degroenekans.nl/locaties/
-- **Eltheto** — Javastraat 118, 1094 HP Amsterdam — Prijs: Gratis — Wanneer: Ma/wo/vr 09:30–12:00
+- **Eltheto** — Javastraat 117, 1094 HP Amsterdam — Prijs: Gratis — Wanneer: Ma/wo/vr 09:30–12:00
   Een gastvrije buurtkerk waar iedereen welkom is om binnen te lopen voor koffie, thee en een praatje. In het aangrenzende eetlokaal staan pannenkoeken en lekkernijen op het menu.
   Let op: Wo: ook het buurtteam aanwezig.
   Website: https://www.elthetokerkamsterdam.nl
-- **Eltheto** — Javastraat 118, 1094 HP Amsterdam — Prijs: Gratis — Wanneer: Maandagen 17:15–18:30 (vol = vol)
-  BuurtBuik Oost redt eten bij winkels en horeca, en vrijwilligers koken er een gratis, gezonde driegangenmaaltijd van. Schuif aan in de Elthetokerk en eet mee met de buurt.
   Let op: Iedereen is welkom, wie het eerst komt, het eerst maalt (vol = vol).
   Website: https://buurtbuik.nl/amsterdam-oost/
 - **Resto VanHarte Oost, Café Genieten (Stadsdeelkantoor Café Genieten)** — Oranje-Vrijstaatplein 2, 1093 NG Amsterdam — Prijs: €8 — Wanneer: Dinsdagen, inloop 17:30, · diner 18:00
@@ -451,7 +449,7 @@ Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op na
   Elke maandag serveert Buurthuis Gein Rosa's Daghap: een lichte maaltijd met toetje voor een klein prijsje. Alleen ter plekke eten, reserveren is niet nodig.
   Let op: Daghap met toetje, €6. Afhalen is niet mogelijk.
   Website: https://www.buurthuizenzuidoost.nl/index.php?id=3916
-- **Samen aan Tafel in Gein (Buurthuis Gein)** — Wisseloord 83, 1107 NB Amsterdam — Prijs: Prijs niet vermeld — Wanneer: Oneven donderdagen 18:00–20:00
+- **Samen aan Tafel in Gein (Buurthuis Gein)** — Wisseloord 83, 1107 NB Amsterdam — Prijs: €3,50 — Wanneer: Oneven donderdagen 16:00–20:00
   Koken, delen en van elkaar leren: bij Samen aan Tafel in Gein bereiden buurtbewoners samen een maaltijd en eten die samen op. Iedereen is welkom.
   Let op: Georganiseerd door PBAZO, de organisatie achter de BuurtHuizen in Zuidoost.
   Website: https://www.buurthuizenzuidoost.nl/index.php?id=3874
@@ -477,7 +475,7 @@ Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op na
   Het buurtontbijt van Nellestein wordt geserveerd in het Campanile Hotel: stel je ontbijt zelf samen uit het buffet, reserveren is niet nodig.
   Let op: Ontbijt €3 (kies 2 items, met koffie/thee, jus d’orange en een gekookt eitje). Niet voor groepen groter dan 4 personen.
   Website: https://www.buurthuizenzuidoost.nl/index.php?id=3333
-- **Buurtmaaltijd Nellestein (Campanile Hotel)** — Loosdrechtdreef 3, 1108 AX Amsterdam — Prijs: Hoofdgerecht €14 — Wanneer: Laatste zondag van de maand 17:00–20:00
+- **Buurtmaaltijd Nellestein (Campanile Hotel)** — Loosdrechtdreef 3, 1108 AX Amsterdam — Prijs: Hoofdgerecht €14 — Wanneer: Eerste zondag van de maand 17:00–20:00
   Eén keer per maand schuiven buurtbewoners van Nellestein aan in het Campanile Hotel voor een buurtmaaltijd en een goed gesprek.
   Let op: Hoofdgerecht €14, voor- of nagerecht €4,50. Aanmelden via info@pbazo.nl; geef allergieën of dieetwensen meteen door.
   Website: https://www.buurthuizenzuidoost.nl/index.php?id=3346
