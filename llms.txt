@@ -1,6 +1,6 @@
 # Community Kitchen Amsterdam
 
-> Eetkaart van Amsterdam: 109 community kitchens, buurtkeukens, restaurants en voedselmarkten waar je gratis of goedkoop lekker en gezond kunt eten, vaak samen met buurtgenoten. Een project van studenten van de Hogeschool van Amsterdam voor De Maatschappij Ben Jij (groep E).
+> Eetkaart van Amsterdam: 118 community kitchens, buurtkeukens, restaurants en voedselmarkten waar je gratis of goedkoop lekker en gezond kunt eten, vaak samen met buurtgenoten. Een project van studenten van de Hogeschool van Amsterdam voor De Maatschappij Ben Jij (groep E).
 
 Website: https://communitykitchenamsterdam.nl
 
@@ -8,7 +8,7 @@ Website: https://communitykitchenamsterdam.nl
 
 Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op naam, gerecht of adres, filteren op dag, maaltijd (ontbijt, lunch, diner, 3 gangen, koffie & thee, boodschappen), voorkeur (vegan, vegetarisch), prijs en stadsdeel, en de route naar een plek opvragen. Controleer vooraf altijd even de website van de plek zelf voor de actuele openingstijden en reserveren. Elke plek heeft een categorie met een eigen kleur op de kaart: echte maaltijd (teal), koffie & thee (zwart), boodschappen (oker) en activiteit (open pin). Een rood vraagteken betekent dat de vermelding een twijfelgeval is — check dan even vóór je gaat.
 
-## Alle plekken (109)
+## Alle plekken (118)
 
 ### Stadsdeel Centrum (9 plekken)
 
@@ -169,7 +169,7 @@ Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op na
   Let op: Twee gangen €13,50, of €9,50 met een Stadspas. Met een Stadspas krijg je ook 25% korting op de lunchkaart. Reserveren via info@buurtboerderij.nl of 020 337 6820.
   Website: https://www.buurtboerderij.nl/nl/eten-drinken
 
-### Stadsdeel Oost (21 plekken)
+### Stadsdeel Oost (30 plekken)
 
 - **BuurtBuik Oost** — Javastraat 118, 1094 HP Amsterdam — Prijs: Gratis — Wanneer: Maandagen 17:15–18:30
   BuurtBuik Oost haalt eten op bij winkels en horeca en kookt er met buurtgenoten een gezonde maaltijd van. Schuif aan en eet gezellig mee met je buren.
@@ -255,6 +255,40 @@ Alle plekken staan op een interactieve kaart op de website. Je kunt zoeken op na
   Inloop en ontmoeting voor Marokkaanse ouderen en mantelzorgers in het Dapperhuis, op woensdagochtend. Georganiseerd door Stichting Prachtvrouwen. Gratis.
   Let op: Voor Marokkaanse ouderen en mantelzorgers.
   Website: https://ontdek020.nl/oost/agenda/26557/moestuinworkshop-lunch
+
+- **Buurtrestaurant Jeruzalem** — Van 't Hofflaan 29A, 1097 EM Amsterdam — Prijs: €5 — Wanneer: Maandagen en woensdagen 17:00–19:00
+  In buurthuis Jeruzalem schuif je aan voor een vers tweegangenmenu voor een klein prijsje. Samen eten, fijne gesprekken en een goede sfeer aan tafel met buurtgenoten.
+  Website: https://wijkconnect.com/amsterdam/oost/agenda/21072/buurtrestaurant
+- **Burenlunch Jeruzalem** — Van 't Hofflaan 29A, 1097 EM Amsterdam — Prijs: €3 — Wanneer: Maandagen en donderdagen 12:00–13:00
+  Bij de burenlunch in buurthuis Jeruzalem eet je soep met brood of een salade en leer je je buren kennen in een ontspannen sfeer.
+  Website: https://wijkconnect.com/amsterdam/oost/agenda/21059/burenlunch
+- **Buurtrestaurant Kraaipan (dinsdag)** — Hofmeyrstraat 67, 1091 LX Amsterdam — Prijs: €6 — Wanneer: Dinsdagen 17:30–19:30 (maaltijd om 18:00)
+  In buurthuis Kraaipan koken vrijwilligers onder leiding van een vrijwillige chef een gezonde tweegangenmaaltijd. Schuif aan en eet mee met de buurt.
+  Let op: Aanmelden vóór maandag 12:00.
+  Website: https://wijkconnect.com/amsterdam/oost/agenda/21884/buurtrestaurant
+- **Buurtrestaurant Kraaipan (vrijdag)** — Hofmeyrstraat 67, 1091 LX Amsterdam — Prijs: €4,50 — Wanneer: Vrijdagen 17:45–19:30 (maaltijd om 18:00)
+  Op vrijdagavond serveert buurthuis Kraaipan een verse, gezonde tweegangenmaaltijd, altijd met een vegetarische optie. Welkom vanaf 17:45, aan tafel om 18:00.
+  Website: https://wijkconnect.com/amsterdam/oost/agenda/20315/buurtrestaurant
+- **Gratis buurtsoep met live pianomuziek** — Derde Oosterparkstraat 159, 1092 CW Amsterdam — Prijs: Gratis — Wanneer: Dinsdagen 11:00–13:00 (soep tussen 12:00 en 13:00)
+  In het Oosterparkhuis maken buurtbewoners een warme, gezonde soep voor elkaar, met live pianomuziek erbij. Schuif aan voor een gratis lunch in goed gezelschap.
+  Let op: Soep om ter plekke te eten, niet om mee te nemen.
+  Website: https://wijkconnect.com/amsterdam/oost/agenda/28320/buurtsoep
+- **Samen lunchen met TeamED** — Dynamo Dapperhuis, Eerste Van Swindenstraat 511, Amsterdam — Prijs: Gratis — Wanneer: Donderdagen 12:00–13:30 (lunch vanaf 12:30)
+  In het Dapperhuis staat elke donderdag een gezonde, gevarieerde lunch klaar voor buurtbewoners, ook voor wie het lastig vindt om alleen de deur uit te gaan. Eerst samen wandelen kan ook: vertrek 11:30 bij het Oosterparkhuis.
+  Let op: Gratis; een eigen bijdrage of donatie is welkom.
+  Website: https://wijkconnect.com/amsterdam/oost/agenda/20172/samen-lunchen
+- **Buurtsoep (Het Parkhuis)** — Anfieldroad 110, 1098 WD Amsterdam — Prijs: €2,50 — Wanneer: Woensdagen 14:00–16:00
+  Elke woensdagmiddag maakt Renée verse soep in Het Parkhuis. Kom langs voor een warme kop soep en een gezellig praatje met buurtgenoten.
+  Let op: €2,50 per kom.
+  Website: https://wijkconnect.com/amsterdam/oost/agenda/24121/buurtsoep
+- **Our Kitchen (Paviljoen C)** — Zuiderzeeweg 11C, 1095 KZ Amsterdam — Prijs: €1 — Wanneer: Dinsdagen 17:00–19:00 (deuren open 16:30)
+  Bij Our Kitchen in Paviljoen C op Zeeburgereiland eet je voor €1 een gezonde maaltijd van gered voedsel en ontmoet je je buren. Tegen voedselverspilling, vóór de buurt.
+  Let op: Samen eten €1; een tas verse boodschappen €4; combinatie €4.
+  Website: https://paviljoenc.nl/agenda/33261/our-kitchen
+- **Buurtinitiatief Hasnaa** — Ed Pelsterpark 8, 1087 EJ Amsterdam — Prijs: Prijs niet vermeld — Wanneer: Maandagen 18:15–22:00 (vanaf 4 januari 2027)
+  Gezond buurtrestaurant in Buurtkamer IJburg: een betaalbare, gezonde maaltijd en een ontmoetingsplek voor IJburgers, in het bijzonder gezinnen met een kleine beurs.
+  Let op: De prijs staat niet vermeld; vraag het in de buurtkamer.
+  Website: https://wijkconnect.com/amsterdam/oost/agenda/20995/buurtinitiatief
 
 ### Stadsdeel Noord (13 plekken)
 
